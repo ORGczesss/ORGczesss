@@ -50,9 +50,11 @@ Status     : Always learning...
 
 ### `> contribution_activity`
 
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/ORGczesss/ORGczesss/output/github-contribution-grid-snake.svg" width="100%" alt="Javohh GitHub Snake"/>
 </div>
+
 
 <div align="center">
 
