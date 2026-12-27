@@ -51,6 +51,10 @@ Status     : Always learning...
 ### `> contribution_activity`
 
 <div align="center">
+  <img src="https://raw.githubusercontent.com/ORGczesss/ORGczesss/output/github-contribution-grid-snake.svg" width="100%" alt="Javohh GitHub Snake"/>
+</div>
+
+<div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ORGczesss&bg_color=050505&color=00FF88&line=00FF88&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 
